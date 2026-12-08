@@ -3,7 +3,8 @@ import { QRCodeSVG } from 'qrcode.react';
 import { BadgeCheck, Lock, ShieldOff } from 'lucide-react';
 import build from '../buildInfo.json';
 
-const SITE_URL = 'https://package-tracking.pages.dev';
+const SITE_URL =
+  typeof window !== 'undefined' ? window.location.origin : 'https://package-tracking-a7z.pages.dev';
 
 export default function Footer() {
   return (
