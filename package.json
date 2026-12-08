@@ -1,0 +1,32 @@
+{
+  "name": "airlink-track",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AIRLINK Track — international courier tracking with live shipment database",
+  "scripts": {
+    "stamp": "node scripts/stamp-build.mjs",
+    "dev": "vite",
+    "build": "node scripts/stamp-build.mjs && vite build",
+    "preview": "vite preview",
+    "db:local": "wrangler d1 execute airlink-db --local --file=./schema.sql",
+    "pages:dev": "npm run build && wrangler pages dev dist --d1=DB",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=package-tracking --branch=main"
+  },
+  "dependencies": {
+    "hono": "^5.0.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.469.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.7",
+    "wrangler": "^4.0.0"
+  }
+}

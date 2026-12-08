@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: hsl(210 73% 14%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-primary-soft: hsl(210 73% 20%);
+  --color-accent: hsl(16 100% 60%);
+  --color-accent-600: hsl(16 100% 52%);
+  --color-accent-foreground: hsl(0 0% 100%);
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(210 73% 14%);
+  --color-muted: hsl(210 20% 96%);
+  --color-muted-foreground: hsl(215 20% 34%);
+  --color-border: hsl(214 30% 91%);
+  --color-card: hsl(0 0% 100%);
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); color: var(--color-foreground); background: var(--color-background); -webkit-font-smoothing: antialiased; }
+* { border-color: var(--color-border); }
+
+.container-page { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1rem; }
+@media (min-width: 640px) { .container-page { padding-inline: 1.5rem; } }
+
+.leaflet-container { font-family: var(--font-sans); }
+.leaflet-pane img { max-width: none; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.animate-fade-up { animation: fadeUp .45s ease both; }
