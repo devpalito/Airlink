@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "db:local": "wrangler d1 execute airlink-db --local --file=./schema.sql",
     "pages:dev": "npm run build && wrangler pages dev dist --d1=DB",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name=package-tracking --branch=main"
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=airlink-tracking --branch=main"
   },
   "dependencies": {
     "hono": "^5.0.0",

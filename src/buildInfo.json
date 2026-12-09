@@ -1,9 +1,9 @@
 {
   "name": "airlink-track",
-  "version": "1.0.0.4",
-  "commit": "77ced70",
-  "dirty": false,
-  "buildNumber": 4,
-  "builtAt": "2026-12-08T23:22:17.871Z",
-  "label": "v1.0.0.4+77ced70"
+  "version": "1.0.0.5",
+  "commit": "063e6c7",
+  "dirty": true,
+  "buildNumber": 5,
+  "builtAt": "2026-12-09T00:16:36.588Z",
+  "label": "v1.0.0.5+063e6c7.dirty"
 }

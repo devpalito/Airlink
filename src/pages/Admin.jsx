@@ -610,7 +610,7 @@ function Dashboard({ onLogout }) {
               <h2 className="flex items-center gap-2 font-bold"><BarChart3 className="h-4 w-4 text-accent" /> Deployment</h2>
               <dl className="mt-4 space-y-2 text-sm">
                 {[
-                  ['App URL', typeof window !== 'undefined' ? window.location.origin : 'https://package-tracking-a7z.pages.dev'],
+                  ['App URL', typeof window !== 'undefined' ? window.location.origin : 'https://airlink-tracking.pages.dev'],
                   ['Build', build.label],
                   ['Build number', String(build.buildNumber)],
                   ['Commit', build.commit],
